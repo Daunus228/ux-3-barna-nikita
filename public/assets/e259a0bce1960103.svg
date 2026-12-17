@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="80" height="56" viewBox="0 0 80 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Vehicle illustration">
+<path id="Vector" d="M12 33L18 16C20 12 25 10 30 10H50C55 10 60 12 62 16L68 33M8 34L16 30H64L72 34V46H8V34Z" stroke-width="2.6" stroke-linejoin="round" stroke="#0B766D"/>
+<path id="Vector_2" d="M20 27L24 17H56L60 27H20Z" stroke-width="2" stroke="#0B766D"/>
+<path id="Vector_3" d="M21 48C23.2091 48 25 46.2091 25 44C25 41.7909 23.2091 40 21 40C18.7909 40 17 41.7909 17 44C17 46.2091 18.7909 48 21 48Z" fill="#0B766D"/>
+<path id="Vector_4" d="M59 48C61.2091 48 63 46.2091 63 44C63 41.7909 61.2091 40 59 40C56.7909 40 55 41.7909 55 44C55 46.2091 56.7909 48 59 48Z" fill="#0B766D"/>
+<path id="Vector_5" d="M11 36H23M57 36H69" stroke-width="3" stroke-linecap="round" stroke="#0B766D"/>
+</g>
+</svg>

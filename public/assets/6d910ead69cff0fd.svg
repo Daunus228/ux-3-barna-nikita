@@ -1,0 +1,8 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="64" height="60" viewBox="0 0 64 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Camera icon">
+<path id="Vector" d="M15 15H49C52.866 15 56 18.134 56 22V44C56 47.866 52.866 51 49 51H15C11.134 51 8 47.866 8 44V22C8 18.134 11.134 15 15 15Z" stroke-width="2.4" stroke="#0B766D"/>
+<path id="Vector_2" d="M24 15L28 9H38L42 15" stroke-width="2.4" stroke-linejoin="round" stroke="#0B766D"/>
+<path id="Vector_3" d="M42 33C42 38.5228 37.5228 43 32 43C26.4772 43 22 38.5228 22 33C22 27.4772 26.4772 23 32 23C37.5228 23 42 27.4772 42 33Z" stroke-width="2.4" stroke="#0B766D"/>
+<path id="Vector_4" d="M47 25C48.1046 25 49 24.1046 49 23C49 21.8954 48.1046 21 47 21C45.8954 21 45 21.8954 45 23C45 24.1046 45.8954 25 47 25Z" fill="#0B766D"/>
+</g>
+</svg>
