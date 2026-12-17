@@ -41,3 +41,5 @@ prejsť na podporu a vrátiť sa do pôvodného chybového stavu.
 Fotografie, odoslanie a výpadok siete sú simulované. Rozpracované údaje ostávajú
 v pamäti Reactu počas navigácie v scenári; obnovenie stránky založí nový stav.
 Prototyp nemá backend, autentifikáciu ani sieťové odosielanie údajov.
+
+odkaz na video: https://tukesk-my.sharepoint.com/:f:/r/personal/nikita_barna_student_tuke_sk/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fnikita%5Fbarna%5Fstudent%5Ftuke%5Fsk%2FDocuments%2FUX%203&share=cgpqSVbyc7l1QrVHHcptALX1EgUD540FpVA1IfOOkWGahJsLVw
